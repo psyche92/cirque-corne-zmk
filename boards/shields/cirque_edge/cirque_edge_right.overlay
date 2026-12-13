@@ -17,7 +17,7 @@
         absolute-right-edge-scroll-enable;
         absolute-scroll-zone = <180>;
         absolute-scroll-divisor = <80>;
-        absolute-relative-divisor = <8>;
+        absolute-relative-divisor = <2>;
     };
 };
 
