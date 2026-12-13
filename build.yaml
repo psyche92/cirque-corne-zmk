@@ -1,4 +1,4 @@
----
+
 include:
   - board: nice_nano//zmk
     shield: corne_left cirque_edge_left
@@ -6,3 +6,6 @@ include:
   - board: nice_nano//zmk
     shield: corne_right cirque_edge_right
     artifact-name: corne_right-cirque-edge
+  - board: nice_nano//zmk
+    shield: settings_reset
+    artifact-name: settings_reset
