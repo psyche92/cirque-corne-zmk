@@ -1,0 +1,26 @@
+#include <zephyr/dt-bindings/gpio/gpio.h>
+#include "cirque_edge.dtsi"
+
+&pro_micro_i2c {
+    status = "okay";
+    clock-frequency = <400000>;
+    glidepoint: glidepoint@2a {
+        compatible = "cirque,pinnacle2";
+        reg = <0x2a>;
+        status = "okay";
+        data-ready-gpios = <&gpio0 6 GPIO_ACTIVE_HIGH>;
+        sensitivity = "1x";
+        sleep-mode-enable;
+        data-mode = "absolute";
+        primary-tap-enable;
+        absolute-tap-drag-enable;
+        absolute-right-edge-scroll-enable;
+        absolute-scroll-zone = <180>;
+        absolute-scroll-divisor = <80>;
+        absolute-relative-divisor = <8>;
+    };
+};
+
+&glidepoint_split {
+    device = <&glidepoint>;
+};

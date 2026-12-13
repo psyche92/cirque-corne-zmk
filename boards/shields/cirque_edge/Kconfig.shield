@@ -1,0 +1,5 @@
+config SHIELD_CIRQUE_EDGE_LEFT
+    def_bool $(shields_list_contains,cirque_edge_left)
+
+config SHIELD_CIRQUE_EDGE_RIGHT
+    def_bool $(shields_list_contains,cirque_edge_right)
